@@ -1,0 +1,6 @@
+title: "Data Science Interview Questions: Statistics, SQL, Product Sense and Machine Learning (2027 Prep Guide)"
+description: "Data science interview questions with answers: probability, statistics, A/B testing, SQL window functions, product sense and metrics, machine learning, model evaluation, GenAI/LLM and behavioral, plus tested Python SQL and stats code."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
